@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+tiktok_output/
+*.pyc
+.DS_Store
